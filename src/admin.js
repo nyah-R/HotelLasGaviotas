@@ -59,6 +59,7 @@ function iniciarPanelAdmin() {
                 <span class="res-id text-primary">RES-${reserva.id}</span>
                 <div class="date-info"><strong>Tel: </strong>${reserva.telefono}</div>
                 <div class="date-info"><strong>Email: </strong>${reserva.email}</div>
+                ${reserva.solicitud ? `<p class="date-info solicitud"></p>` : ""}
             </div>
             <div class="col-4 text-end">
                 <span class="status-badge ${claseBadge}">${reserva.estado.toUpperCase()}</span>
@@ -84,6 +85,10 @@ function iniciarPanelAdmin() {
     `;
         const nombrePersona = card.querySelector(".guest-name");
         nombrePersona.textContent = reserva.nombre;
+        if (reserva.solicitud) {
+            const textoSolicitud = card.querySelector(".solicitud");
+            textoSolicitud.textContent = `Solicitud: ${reserva.solicitud}`;
+        }
         return card;
     }
 
