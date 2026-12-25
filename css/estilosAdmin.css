@@ -1,0 +1,256 @@
+:root {
+    --primary-color: #00677e;
+    --primary-container: #00a8cc;
+    --on-primary-container: #003745;
+    --background: #f4faff;
+    --surface: #ffffff;
+    --surface-container-low: #e9f5fe;
+    --surface-container: #e4f0f8;
+    --surface-dim: #d0dce4;
+    --on-surface: #121d23;
+    --on-surface-variant: #3d494d;
+    --outline-variant: #bcc8ce;
+    --secondary-fixed: #f0e1c591;
+    --on-secondary-fixed-variant: #4f4631;
+    --tertiary-fixed: "#ffdad4";
+    --on-tertiary-fixed-variant: #842415;
+    --error: #ba1a1a;
+    --error-container: #ffdad6;
+    --coral-accent: #ff7f50;
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--on-surface);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styling */
+header {
+    background: white;
+    border-bottom: 1px solid rgba(188, 200, 206, 0.3);
+    padding: 0.75rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand-text {
+    font-family: var(--font-display);
+    color: var(--primary-container);
+    font-size: 1.5rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+}
+
+.back-link {
+    text-decoration: none;
+    color: var(--on-surface-variant);
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: var(--primary-color);
+}
+
+/* Banner */
+.banner-hero {
+    height: 220px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Content Area */
+.content-canvas {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    width: 100%;
+    flex: 1;
+}
+
+h1 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--on-surface);
+    margin-bottom: 1.5rem;
+}
+
+/* Filters */
+.form-control-custom {
+    border: 1px solid var(--outline-variant);
+    border-radius: 0.5rem;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+}
+
+/* Reservation Cards - Matching Image 4 */
+.reservation-card {
+    background: var(--surface);
+    border: 1px solid rgba(188, 200, 206, 0.4);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    transition: box-shadow 0.2s;
+}
+
+.reservation-card:hover {
+    box-shadow: 0 4px 20px rgba(0, 103, 126, 0.08);
+}
+
+.guest-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 0.1rem;
+    color: var(--on-surface);
+}
+
+.res-id {
+    font-size: 0.85rem;
+    color: var(--primary-container);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.date-info {
+    font-size: 0.85rem;
+    color: var(--on-surface-variant);
+    margin-bottom: 0.25rem;
+}
+
+
+
+.date-info strong {
+    color: #666;
+    font-weight: 700;
+}
+
+.room-type {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--on-surface);
+    text-align: right;
+}
+
+.guest-count {
+    font-size: 0.85rem;
+    color: var(--on-surface-variant);
+    text-align: right;
+}
+
+.status-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.5rem;
+    text-transform: uppercase;
+}
+
+.badge-pendiente {
+    background-color: var(--secondary-fixed);
+    color: var(--on-secondary-fixed-variant);
+
+}
+
+.badge-confirmada {
+    background-color: var(--surface-container-low);
+    color: var(--primary-color);
+}
+
+/* Buttons */
+.btn-action {
+    width: 100%;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    padding: 0.75rem;
+    margin-top: 1rem;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.btn-accept {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-accept:hover {
+    background-color: #005063;
+    color: white;
+}
+
+.btn-cancel {
+    background: transparent;
+    border-color: var(--error);
+    color: var(--error);
+}
+
+.btn-cancel:hover {
+    background: var(--error-container);
+    color: var(--error);
+}
+
+.footer {
+    background-color: var(--surface-dim);
+    padding: 2rem;
+    font-size: 0.8rem;
+    color: var(--on-surface-variant);
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .room-info-col {
+        text-align: left !important;
+        margin-top: 1rem;
+    }
+
+    .room-type,
+    .guest-count {
+        text-align: left !important;
+    }
+}
+
+/* fallback */
+@font-face {
+    font-family: 'Material Symbols Outlined';
+    font-style: normal;
+    font-weight: 100 700;
+    src: url(https://fonts.gstatic.com/s/materialsymbolsoutlined/v362/kJEPBvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJO1Q.woff2) format('woff2');
+}
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}

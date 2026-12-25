@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>Gestión de Reservas</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/estilosAdmin.css">
+
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-4">
+            <a class="back-link d-none d-md-flex" href="index.html">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </a>
+            <a class="brand-text" href="index.html#HeroSection">
+                <span class="material-symbols-outlined" style=" font-size: 2rem;">waves</span>
+                Las Gaviotas
+            </a>
+
+        </div>
+        <div class="d-flex align-items-center gap-3">
+            <a class="back-link d-md-none" href="index.html">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </a>
+            <span class="d-none d-md-inline fw-semibold">Bienvenida, Carolina</span>
+            <button class="btn p-1 border-0">
+                <span class="material-symbols-outlined"
+                    style="font-variation-settings: 'FILL' 0; font-size: 2rem; ">account_circle</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ================= IMAGEN BANNER ================= -->
+
+    <section class="banner-hero">
+        <img alt="Playa Las Gaviotas" src="img/general/gestion.png">
+    </section>
+
+    <!-- ================= CONTENIDO ================= -->
+
+    <main id="panelAdmin" class="d-none">
+        <div class="content-canvas">
+            <h1>Gestión de Reservas</h1>
+
+            <!-- BUSCADOR Y FILTROS -->
+            <div class="row g-2 mb-4">
+                <div class="col-12">
+                    <div class="position-relative">
+                        <span
+                            class="material-symbols-outlined position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"
+                            style="font-size: 1.2rem;">search</span>
+                        <input class="form-control form-control-custom ps-5" id="buscarNombre"
+                            placeholder="Buscar por nombre..." type="text" />
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <input class="form-control form-control-custom" id="filtroFecha" type="date" />
+                </div>
+                <div class="col-md-6">
+                    <select class="form-select form-control-custom" id="filtroEstado">
+                        <option value="" selected>Todos</option>
+                        <option value="Pendiente">Pendiente</option>
+                        <option value="Confirmada">Confirmada</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- lista de reservas: se genera dinámicamente desde localStorage (ver src/admin.js) -->
+            <div id="mensajeAdmin"></div>
+            <div class="reservation-list" id="listaReservas">
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class=" footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+                <div class="text-center text-md-start" style="max-width: 400px;">
+                    <a class="d-flex align-items-center justify-content-center justify-content-md-start text-decoration-none fw-bold fs-4 mb-2"
+                        href="#" style="color: var(--primary-container);">
+                        <span class="material-symbols-outlined me-2 fs-2"
+                            style="font-variation-settings: 'FILL' 1;">waves</span>
+                        Las Gaviotas
+                    </a>
+                    <p class="text-light opacity-50 small mb-0">
+                        Panel administrativo para la gestión de reservas del hotel.
+                    </p>
+                </div>
+                <div class="text-center text-md-end">
+                    <p class="small mb-0 opacity-50">© 2026 Las Gaviotas Luxury Resort.</p>
+                    <p class="small mb-0 opacity-50">Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalCancelarReserva" tabindex="-1" aria-labelledby="modalCancelarReservaLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-teal fw-bold" id="modalCancelarReservaLabel">Cancelar reserva</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    ¿Está segura de que desea cancelar esta reserva? Esta acción no se puede deshacer.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary rounded-pill px-4"
+                        data-bs-dismiss="modal">No, mantener</button>
+                    <button type="button" class="btn btn-primary rounded-pill px-4" id="btnConfirmarCancelacion">Sí,
+                        cancelar reserva</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalLoginAdmin" tabindex="-1" aria-labelledby="modalLoginAdminLabel" aria-hidden="true"
+        data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-teal fw-bold" id="modalLoginAdminLabel">Acceso administrador</h5>
+                </div>
+                <div class="modal-body">
+                    <div id="mensajeLogin"></div>
+                    <form id="formLogin">
+                        <div class="mb-3">
+                            <label for="usuarioLogin" class="form-label">Usuario</label>
+                            <input type="text" class="form-control" id="usuarioLogin" autocomplete="off">
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordLogin" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="passwordLogin" autocomplete="off">
+                        </div>
+                        <button type="submit" class="btn btn-primary rounded-pill px-4 w-100">Ingresar</button>
+                    </form>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-outline-secondary rounded-pill px-4"
+                        id="btnCancelarLogin">Volver al sitio</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/core/reservas.js"></script>
+    <script src="src/core/auth.js"></script>
+    <script src="src/auth.js"></script>
+    <script src="src/admin.js"></script>
+
+</body>
+
+</html>

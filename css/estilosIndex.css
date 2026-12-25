@@ -1,0 +1,493 @@
+/*=========================
+        Navbar
+==========================*/
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 103, 126, 0.1);
+}
+
+nav a.nav-link {
+    color: var(--on-surface);
+    transition: color 0.3s ease;
+}
+
+nav a.nav-link:hover {
+    color: var(--bs-primary);
+}
+
+nav .iconoNavbar {
+    font-size: 2rem;
+}
+
+#iconoWaves {
+    color: var(--bs-primary);
+    font-variation-settings: 'FILL' 1;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        margin-top: 1rem;
+        padding: 1rem;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        border-radius: 1rem;
+    }
+
+    .navbar-nav .nav-item {
+        margin-bottom: 0.5rem;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 0.6rem 1rem;
+    }
+}
+
+/*=========================
+        Card
+==========================*/
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.imagenHabitacion {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/*=========================
+        Hero
+==========================*/
+
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/general/inicio.png') no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+#botonHero {
+    backdrop-filter: blur(5px);
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5vw + 1rem, 5.5rem);
+    line-height: 1.1;
+}
+
+.hero-lead {
+    font-size: clamp(1rem, 1vw + 0.7rem, 1.4rem);
+    line-height: 1.5;
+}
+
+#heroSubtitle {
+    letter-spacing: 3px;
+    color: #ffdad4;
+    font-size: clamp(0.75rem, 0.5vw + 0.6rem, 1rem);
+}
+
+.hero-btn {
+    font-size: clamp(0.9rem, 0.6vw + 0.7rem, 1.2rem);
+    padding: clamp(0.6rem, 1vw, 1rem) clamp(1.5rem, 3vw, 3rem);
+}
+
+.section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/*=========================
+      Títulos secciones
+==========================*/
+
+.section-label {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-subtitle,
+#sectionSubtitulo,
+#serviciosSubtitulo,
+#faqSubtitulo {
+    letter-spacing: 2px;
+    color: var(--coral);
+    font-size: clamp(0.75rem, 0.5vw + 0.6rem, 1rem);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/*=========================
+        Servicios
+==========================*/
+
+.service-content {
+    max-width: 450px;
+}
+
+.service-featured-card {
+    min-height: 500px;
+    background: linear-gradient(to right, rgba(0, 103, 126, 0.7), transparent), url('../img/general/interior.jpg') no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1.5rem;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-list-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.service-list-item:hover {
+    border-left: 4px solid var(--coral);
+    transform: translateX(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.service-icon-box {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(0, 168, 204, 0.1);
+    color: var(--bs-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+#ServiciosSection,
+#GaleriaSection,
+#faq {
+    background-color: var(--surface);
+}
+
+
+/* ==========================
+   GALERÍA - Experiencias Destacadas
+========================== */
+
+.gallery-card {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+.gallery-card-lg {
+    height: 340px;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease, filter 0.3s ease;
+    /* unifica un poco el tono entre fotos de día/noche */
+    filter: saturate(1.05) contrast(1.03);
+}
+
+.gallery-card:hover img {
+    transform: scale(1.06);
+}
+
+/* Overlay degradado para que el texto siempre sea legible,
+   sin importar si la foto es clara u oscura */
+.gallery-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 45%);
+    pointer-events: none;
+}
+
+.gallery-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+    width: 100%;
+    padding: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: white;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.gallery-caption .material-symbols-outlined {
+    font-variation-settings: 'FILL' 1;
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+
+    .gallery-card,
+    .gallery-card-lg {
+        height: 240px;
+    }
+
+    .gallery-caption {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/*===================
+   WAVE DIVIDER
+===================*/
+
+
+.wave-divider {
+    width: 100%;
+    line-height: 0;
+    margin-top: -3rem;
+    margin-bottom: -3rem;
+    position: relative;
+    z-index: 1;
+}
+
+.wave-divider svg {
+    width: 100%;
+    height: 60px;
+    display: block;
+}
+
+.wave-divider path {
+    fill: var(--bs-primary);
+    opacity: 0.08;
+}
+
+/*=========================
+   CALIFICACIÓN ESTRELLAS
+==========================*/
+
+
+.star-rating .material-symbols-outlined {
+    font-variation-settings: 'FILL' 1;
+    color: var(--gold);
+}
+
+.star-rating .star-half {
+    font-variation-settings: 'FILL' 0;
+    position: relative;
+}
+
+.star-rating .star-half::before {
+    content: "star_half";
+    font-family: 'Material Symbols Outlined';
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-variation-settings: 'FILL' 1;
+    color: var(--gold);
+}
+
+.star-rating .star-outline {
+    font-variation-settings: 'FILL' 0;
+    color: #dee2e6;
+}
+
+/* ==========================
+   FORMULARIO DE OPINIONES
+========================== */
+
+.formulario-opinion {
+    background-color: white;
+    padding: 3rem;
+    border-radius: 1.5rem;
+
+    border: 1px solid rgba(0, 103, 126, 0.12);
+
+    box-shadow:
+        0 15px 40px rgba(0, 103, 126, 0.10);
+}
+
+.opinion-icono {
+    width: 58px;
+    height: 58px;
+
+    margin: 0 auto 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: rgba(0, 168, 204, 0.10);
+    color: var(--bs-primary);
+}
+
+.opinion-icono .material-symbols-outlined {
+    font-size: 28px;
+
+    font-variation-settings:
+        'FILL' 1,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 28;
+}
+
+.calificacion-linea {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.calificacion-linea .form-label {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.estrellas-input {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.estrella {
+    padding: 0;
+    border: none;
+    background: transparent;
+
+    color: #d5dee3;
+    cursor: pointer;
+
+    transition: color 0.2s ease;
+}
+
+.estrella .material-symbols-outlined {
+    font-size: 2rem;
+
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 28;
+}
+
+.estrella.activa {
+    color: var(--gold);
+}
+
+.estrella.activa .material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 1,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 28;
+}
+
+/* Celular */
+@media (max-width: 576px) {
+
+    .formulario-opinion {
+        padding: 2rem 1.25rem;
+    }
+
+    .calificacion-linea {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+    }
+}
+
+/* ==========================
+   MAPA GOOGLE
+========================== */
+
+.map-container {
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    margin: 0 auto;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+}
+
+/* ==========================
+   RESERVA
+========================== */
+
+.back-link {
+    color: #343637;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.back-link:hover {
+    color: #495057;
+}
+
+.reserva-header {
+    background-color: #fefefe;
+    border-bottom: 1px solid rgba(0, 103, 126, 0.1);
+}
+
+/*=========================
+   Footer
+==========================*/
+
+.btn-outline-teal i {
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+/* Iconos redes sociales footer */
+footer .btn.rounded-circle {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .btn.rounded-circle i {
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+
+#agenteSimbolo {
+    color: var(--coral);
+    background-color: rgba(255, 127, 80, 0.1);
+}
+
+
+.footerTitulo {
+    letter-spacing: 1px;
+}

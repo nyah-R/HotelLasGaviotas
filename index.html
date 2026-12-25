@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotel Las Gaviotas</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@400;500;600&display=swap">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/estilosIndex.css">
+    <link rel="stylesheet" href="css/global.css">
+
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg sticky-top navbar-light py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center brand-text text-teal fw-bold fs-4" href="#HeroSection">
+                <span class="material-symbols-outlined iconoNavbar">waves</span>
+                Las Gaviotas
+            </a>
+            <button class="navbar-toggler border-0" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link px-3 active fw-semibold text-teal"
+                            href="#HeroSection">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#HabitacionesSection">Habitaciones</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#ServiciosSection">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#GaleriaSection">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#opiniones">Opiniones</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#faq">Preguntas Frecuentes</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#ContactoSection">Contacto</a></li>
+                </ul>
+                <a class="btn btn-primary rounded-pill px-4 py-2 fw-semibold d-block d-lg-inline-block text-center"
+                    href="Admin.html">Ingresar</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <header id="HeroSection" class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p id="heroSubtitle" class="text-uppercase tracking-widest fw-bold mb-3 small">
+                        Tu descanso comienza aquí</p>
+                    <h1 class="hero-title fw-bold mb-4">Hotel Las Gaviotas</h1>
+                    <p class="hero-lead mb-5 px-md-6 opacity-100">
+                        Donde el mar susurra y el lujo descansa: Tu refugio a solo dos cuadras del paraíso.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                        <button class="btn btn-primary hero-btn rounded-3 shadow"
+                            onclick="window.location.href='Reserva.html'">Reserva tu
+                            Experiencia</button>
+                        <button id="botonHero" class="btn btn-outline-light hero-btn rounded-3"
+                            onclick="window.location.href='#HabitacionesSection'">
+                            Ver Habitaciones</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HABITACIONES ================= -->
+
+    <section id="HabitacionesSection" class="section-padding bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle fw-bold small mb-2">Confort y Elegancia</p>
+                <h2 class="display-5 fw-bold text-teal">Nuestras Habitaciones</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Estándar -->
+                <div class="col-md-6 col-lg-3">
+                    <article class="card shadow-sm h-100" aria-labelledby="habitacion-estandar-titulo">
+                        <img alt="Habitación Estándar" class="imagenHabitacion card-img-top object-fit-cover"
+                            src="img/habitaciones/HabitacionEstandar.jpg" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-teal" id="habitacion-estandar-titulo">Estándar</h5>
+                            <p class="card-text text-secondary small mb-3">Perfecta para una escapada relajante. Confort
+                                esencial con estilo boutique.</p>
+                            <div class="mt-auto">
+                                <p class="fw-bold mb-1">USD 90<span class="small fw-normal"> / noche</span></p>
+                                <p class="text-coral small mb-3">8 disponibles</p>
+                                <button aria-label="Reservar habitación Estándar"
+                                    class="btn btn-primary w-100 rounded-pill"
+                                    onclick="window.location.href='Reserva.html'">Reservar Ahora</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Doble -->
+                <div class="col-md-6 col-lg-3">
+                    <article class="card shadow-sm h-100" aria-labelledby="habitacion-doble-titulo">
+                        <img alt="Habitación Doble" class="imagenHabitacion card-img-top object-fit-cover"
+                            src="img/habitaciones/HabitacionDoble.png" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-teal" id="habitacion-doble-titulo">Doble</h5>
+                            <p class="card-text text-secondary small mb-3">4 huéspedes; 1 cama matrimonial y 2
+                                individuales. Espacio para todos.</p>
+                            <div class="mt-auto">
+                                <p class="fw-bold mb-1">USD 140<span class="small fw-normal"> / noche</span></p>
+                                <p class="text-coral small mb-3">6 disponibles</p>
+                                <button aria-label="Reservar habitación Doble"
+                                    class="btn btn-primary w-100 rounded-pill"
+                                    onclick="window.location.href='Reserva.html'">Reservar Ahora</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Suite -->
+                <div class="col-md-6 col-lg-3">
+                    <article class="card shadow-sm h-100" aria-labelledby="habitacion-suite-titulo">
+                        <img alt="Suite" class="imagenHabitacion card-img-top object-fit-cover"
+                            src="img/habitaciones/HabitacionSuite.jpg" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-teal" id="habitacion-suite-titulo">Suite</h5>
+                            <p class="card-text text-secondary small mb-3">2 huéspedes; jacuzzi privado y vista
+                                espectacular al mar.</p>
+                            <div class="mt-auto">
+                                <p class="fw-bold mb-1">USD 190<span class="small fw-normal"> / noche</span></p>
+                                <p class="text-coral small mb-3">3 disponibles</p>
+                                <button aria-label="Reservar habitación Suite"
+                                    class="btn btn-primary w-100 rounded-pill"
+                                    onclick="window.location.href='Reserva.html'">Reservar Ahora</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Familiar -->
+                <div class="col-md-6 col-lg-3">
+                    <article class="card shadow-sm h-100" aria-labelledby="habitacion-familiar-titulo">
+                        <img alt="Habitación Familiar" class="imagenHabitacion card-img-top object-fit-cover"
+                            src="img/habitaciones/HabitacionFamiliar.png" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold text-teal" id="habitacion-familiar-titulo">Familiar</h5>
+                            <p class="card-text text-secondary small mb-3">6 huéspedes; dos ambientes amplios para la
+                                máxima comodidad familiar.</p>
+                            <div class="mt-auto">
+                                <p class="fw-bold mb-1">USD 240<span class="small fw-normal"> / noche</span></p>
+                                <p class="text-coral small mb-3">3 disponibles</p>
+                                <button aria-label="Reservar habitación Familiar"
+                                    class="btn btn-primary w-100 rounded-pill"
+                                    onclick="window.location.href='Reserva.html'">Reservar Ahora</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+
+    <section id="ServiciosSection" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle fw-bold small mb-2">Todo para disfrutar tu estadía</p>
+                <h2 class="display-5 fw-bold text-teal">
+                    Una experiencia pensada para vos
+                </h2>
+            </div>
+            <div class="row g-5 align-items-center">
+                <!-- Experiencia destacada -->
+                <div class="col-lg-7">
+                    <div class="service-featured-card shadow-lg">
+                        <div class="position-relative z-1 service-content">
+                            <span class="badge bg-coral mb-3 px-3 py-2 text-uppercase">Las Gaviotas</span>
+                            <h3 class="display-6 fw-bold mb-3">Tu descanso, nuestra prioridad</h3>
+                            <p class="lead opacity-90 mb-4">
+                                Disfrutá de una estadía cómoda y tranquila,
+                                con espacios pensados para que te sientas
+                                como en casa.
+                            </p>
+                            <a href="Servicios.html" class="btn btn-outline-light rounded-pill px-4 py-2">
+                                Descubrir nuestros servicios
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Características -->
+                <div class="col-lg-5">
+                    <div class="d-flex flex-column gap-4">
+
+                        <!-- Característica 1 -->
+                        <div class="service-list-item shadow-sm">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="service-icon-box flex-shrink-0">
+                                    <span class="material-symbols-outlined">beach_access</span>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold text-teal mb-1">Cerca de la playa</h5>
+                                    <p class="text-secondary small mb-0">
+                                        Estamos ubicados a pocos minutos de la costa,
+                                        para que puedas disfrutar del mar durante
+                                        tu estadía.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Característica 2 -->
+                        <div class="service-list-item shadow-sm ms-md-4">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="service-icon-box flex-shrink-0" id="agenteSimbolo">
+                                    <span class="material-symbols-outlined">support_agent</span>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold text-teal mb-1">
+                                        Atención personalizada
+                                    </h5>
+                                    <p class="text-secondary small mb-0">
+                                        Nuestro equipo está disponible para ayudarte
+                                        y acompañarte durante toda tu estadía.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Característica 3 -->
+                        <div class="service-list-item shadow-sm">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="service-icon-box flex-shrink-0">
+                                    <span class="material-symbols-outlined">family_restroom</span>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold text-teal mb-1">
+                                        Un espacio para todos
+                                    </h5>
+                                    <p class="text-secondary small mb-0">
+                                        Contamos con diferentes opciones de alojamiento
+                                        para parejas, familias y grupos.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón -->
+            <div class="text-center mt-5">
+                <a href="Servicios.html" class="btn btn-primary rounded-pill px-5 py-2 fw-semibold">
+                    Conocer todos los servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WAVE DIVIDER ================= -->
+
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,32 C240,80 480,0 720,32 C960,64 1200,16 1440,48 L1440,80 L0,80 Z"></path>
+        </svg>
+    </div>
+
+    <!-- ================= GALERIA ================= -->
+
+    <section id="GaleriaSection" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle text-coral text-uppercase fw-bold small mb-2 section-label">Exclusividad en
+                    cada detalle</p>
+                <h2 class="display-5 fw-bold text-teal">Experiencias Destacadas</h2>
+            </div>
+            <div class="row g-4">
+                <!-- FOTO 1 -->
+                <div class="col-md-8 col-lg-8">
+                    <div class="card shadow-sm gallery-card gallery-card-lg">
+                        <img alt="Luxury Suites" class="card-img object-fit-cover" src="img/galeria/galeria1.jpg">
+                        <div class="gallery-caption">
+                            <span class="material-symbols-outlined">bed</span>
+                            <span>Habitaciones con vista al mar</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- FOTO 2 -->
+                <div class="col-md-4 col-lg-4">
+                    <div class="card shadow-sm gallery-card gallery-card-lg">
+                        <img alt="Oceanfront Dining" class="card-img object-fit-cover" src="img/galeria/galeria2.jpg">
+                        <div class="gallery-caption">
+                            <span class="material-symbols-outlined">restaurant</span>
+                            <span>Cena junto a la piscina</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- FOTO 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm gallery-card">
+                        <img alt="Wellness Spa" class="card-img object-fit-cover" src="img/galeria/galeria3.jpg">
+                        <div class="gallery-caption">
+                            <span class="material-symbols-outlined">pets</span>
+                            <span>Pet friendly</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- FOTO 4 -->
+                <div class="col-md-6 col-lg-8">
+                    <div class="card shadow-sm gallery-card">
+                        <img alt="Experiences" class="card-img object-fit-cover" src="img/galeria/galeria4.png">
+                        <div class="gallery-caption">
+                            <span class="material-symbols-outlined">airport_shuttle</span>
+                            <span>Traslado al aeropuerto</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= OPINIONES ================= -->
+
+    <section id="opiniones" class="section-padding bg-white">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <p class="section-subtitle text-coral text-uppercase fw-bold small mb-2 section-label">
+                    Experiencias Reales
+                </p>
+
+                <h2 class="display-5 fw-bold text-teal">
+                    Voces de Nuestros Huéspedes
+                </h2>
+            </div>
+
+            <!-- Lista de opiniones -->
+            <div id="listaOpiniones" class="row g-4 mb-5">
+            </div>
+
+            <!-- Formulario de comentarios -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="formulario-opinion">
+                        <div class="text-center mb-4">
+                            <div class="opinion-icono">
+                                <span class="material-symbols-outlined">rate_review</span>
+                            </div>
+                            <p class="section-subtitle mb-2">
+                                TU EXPERIENCIA NOS IMPORTA
+                            </p>
+                            <h3 class="text-teal fw-bold mb-2">
+                                ¿Cómo fue tu estadía?
+                            </h3>
+                            <p class="text-secondary mb-0">
+                                Compartí tu experiencia y ayudanos a seguir creando
+                                momentos inolvidables.
+                            </p>
+                        </div>
+                        <div id="mensajeComentario"></div>
+                        <form id="formComentario">
+                            <div class="mb-4">
+                                <label for="nombreComentario" class="form-label">Tu nombre</label>
+                                <input type="text" class="form-control" id="nombreComentario"
+                                    placeholder="Ingresá tu nombre">
+                            </div>
+                            <div class="mb-4">
+                                <div class="calificacion-linea">
+                                    <label class="form-label mb-0">Calificación:</label>
+                                    <div class="estrellas-input" id="calificacionComentario">
+                                        <button type="button" class="estrella" data-valor="1" aria-label="1 estrella">
+                                            <span class="material-symbols-outlined">star</span>
+                                        </button>
+                                        <button type="button" class="estrella" data-valor="2" aria-label="2 estrellas">
+                                            <span class="material-symbols-outlined">star</span>
+                                        </button>
+                                        <button type="button" class="estrella" data-valor="3" aria-label="3 estrellas">
+                                            <span class="material-symbols-outlined">star</span>
+                                        </button>
+                                        <button type="button" class="estrella" data-valor="4" aria-label="4 estrellas">
+                                            <span class="material-symbols-outlined">star</span>
+                                        </button>
+                                        <button type="button" class="estrella" data-valor="5" aria-label="5 estrellas">
+                                            <span class="material-symbols-outlined">star</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <input type="hidden" id="valorCalificacion" value="">
+                            </div>
+                            <div class="mb-4">
+                                <label for="textoComentario" class="form-label">
+                                    Contanos sobre tu experiencia
+                                    <span class="text-secondary fw-normal">(opcional)
+                                    </span>
+                                </label>
+                                <textarea class="form-control" id="textoComentario" rows="4"
+                                    placeholder="¿Qué fue lo que más disfrutaste de tu estadía?"></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary rounded-pill px-5 py-3">
+                                    Compartir mi experiencia
+                                    <span class="material-symbols-outlined me-2">send</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <p class="section-subtitle" class="fw-bold small mb-2">Resolvemos tus dudas</p>
+                        <h2 class="display-5 fw-bold text-teal">Preguntas Frecuentes</h2>
+                    </div>
+                    <div class="accordion accordion-flush shadow-sm rounded-3 overflow-hidden" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-semibold text-teal" data-bs-target="#faq1"
+                                    data-bs-toggle="collapse" type="button">Horarios de check-in/check-out</button>
+                            </h2>
+                            <div class="accordion-collapse collapse show" data-bs-parent="#faqAccordion" id="faq1">
+                                <div class="accordion-body text-secondary">El check-in es a partir de las 15:00 y el
+                                    check-out debe realizarse antes de las 12:00. Ofrecemos servicio de resguardo de
+                                    equipaje.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold text-teal" data-bs-target="#faq2"
+                                    data-bs-toggle="collapse" type="button">Ubicación</button>
+                            </h2>
+                            <div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faq2">
+                                <div class="accordion-body text-secondary">Estamos ubicados en el corazón de Playa
+                                    Paraíso, a tan solo 2 cuadras (aprox. 200 metros) de la orilla del mar.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold text-teal" data-bs-target="#faq3"
+                                    data-bs-toggle="collapse" type="button">Actividades en la zona</button>
+                            </h2>
+                            <div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faq3">
+                                <div class="accordion-body text-secondary">Desde snorkel y buceo hasta tours por cenotes
+                                    cercanos y paseos en yate. Nuestro concierge puede organizar cualquier experiencia
+                                    para ti.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold text-teal" data-bs-target="#faq4"
+                                    data-bs-toggle="collapse" type="button">Precios</button>
+                            </h2>
+                            <div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faq4">
+                                <div class="accordion-body text-secondary">Nuestras tarifas varían según la temporada y
+                                    el tipo de habitación, comenzando desde los $90 USD por noche.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold text-teal" data-bs-target="#faq5"
+                                    data-bs-toggle="collapse" type="button">Política de mascotas</button>
+                            </h2>
+                            <div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faq5">
+                                <div class="accordion-body text-secondary">Somos un resort pet-friendly. Aceptamos
+                                    mascotas pequeñas con un cargo adicional por limpieza profunda.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+
+    <section id="ContactoSection" class="section-padding bg-white">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="map-container rounded-4 overflow-hidden shadow-sm">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2134.0300781613446!2d-55.288394378304254!3d-34.8567534106596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e1!3m2!1ses-419!2suy!4v1785255948321!5m2!1ses-419!2suy"
+                            width="600" height="450" style="border: 0;" allowfullscreen loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <p class="text-coral text-uppercase fw-bold small mb-2 section-label">Estamos aquí para ti</p>
+                    <h2 class="display-5 fw-bold text-teal mb-4">Contáctanos</h2>
+                    <div class="mb-4">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="material-symbols-outlined text-teal">location_on</span>
+                            <span class="text-secondary">Rambla de los Argentinos 1200, Piriápolis, Maldonado,
+                                Uruguay</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="material-symbols-outlined text-teal">phone</span>
+                            <span class="text-secondary"> +598 12 123 456</span>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column gap-3">
+                        <a class="btn btn-primary rounded-pill px-4 py-3
+                            d-inline-flex align-items-center
+                justify-content-center gap-2 shadow-sm w-fit" href="https://wa.me/59812123456" target="_blank"
+                            rel="noopener">
+                            <i class="bi bi-whatsapp"></i>
+                            Escribinos por WhatsApp
+                        </a>
+                        <!-- Correo -->
+                        <div class="contacto-email mt-3">
+                            <p class="fw-bold text-teal mb-1">¿Necesitás más información?</p>
+                            <p class="text-secondary mb-0">
+                                Estamos para ayudarte:
+                                <a href="mailto:contacto@lasgaviotashotel.com">
+                                    contacto@lasgaviotashotel.com
+                                </a>
+                            </p>
+                        </div>
+                        <!-- Redes -->
+                        <div class="mt-3">
+                            <p class="fw-bold text-teal mb-3">Seguinos en redes</p>
+                            <div class="d-flex gap-3">
+                                <!-- Instagram -->
+                                <a class="btn btn-outline-teal rounded-circle p-2" href="#" aria-label="Instagram"
+                                    title="Instagram">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+
+                                <!-- WhatsApp -->
+                                <a class="btn btn-outline-teal rounded-circle p-2" href="https://wa.me/59812123456"
+                                    target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                                    <i class="bi bi-whatsapp"></i>
+                                </a>
+
+                                <!-- Facebook -->
+                                <a class="btn btn-outline-teal rounded-circle p-2" href="#" aria-label="Facebook"
+                                    title="Facebook">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-dark text-light section-padding pb-4">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Información del hotel -->
+                <div class="col-lg-4">
+                    <a class="d-flex align-items-center text-teal text-decoration-none fw-bold fs-4 mb-4"
+                        href="index.html">
+                        <span class="material-symbols-outlined me-2 fs-2">waves</span>
+                        Las Gaviotas
+                    </a>
+                    <p class="text-light opacity-50 pe-lg-5 mb-4">
+                        Un espacio pensado para disfrutar del descanso, la naturaleza y la tranquilidad junto al mar en
+                        Piriápolis.
+                    </p>
+                    <!-- Redes -->
+                    <div class="d-flex gap-3">
+                        <!-- Instagram -->
+                        <a class="btn btn-sm btn-outline-light rounded-circle p-2" href="#" aria-label="Instagram"
+                            title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <!-- WhatsApp -->
+                        <a class="btn btn-sm btn-outline-light rounded-circle p-2" href="https://wa.me/59812123456"
+                            target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <!-- Facebook -->
+                        <a class="btn btn-sm btn-outline-light rounded-circle p-2" href="#" aria-label="Facebook"
+                            title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Explorar -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="text-uppercase fw-bold mb-4 small footerTitulo">Explorar</h6>
+                    <ul class="list-unstyled opacity-75">
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#ServiciosSection">Servicios</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#GaleriaSection">Galería</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small" href="Servicios.html">Conocé
+                                nuestros servicios</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small" href="Reserva.html">Reservá tu
+                                estadía</a></li>
+                    </ul>
+                </div>
+                <!-- El hotel -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="text-uppercase fw-bold mb-4 small footerTitulo">El hotel</h6>
+                    <ul class="list-unstyled opacity-75">
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#opiniones">Opiniones</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#faq">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#ContactoSection">Contacto</a></li>
+                    </ul>
+                </div>
+                <!-- Contacto -->
+                <div class="col-md-6 col-lg-4">
+                    <h6 class="text-uppercase fw-bold mb-4 small footerTitulo">Contacto</h6>
+                    <ul class="list-unstyled opacity-75">
+                        <li class="mb-3 d-flex gap-3 small">
+                            <span class="material-symbols-outlined text-teal fs-5">location_on</span>
+                            Rambla de los Argentinos 1200, Piriápolis, Maldonado, Uruguay
+                        </li>
+                        <li class="mb-3 d-flex gap-3 small">
+                            <span class="material-symbols-outlined text-teal fs-5">phone</span>
+                            +598 12 123 456
+                        </li>
+                        <li class="mb-0">
+                            <a class="btn btn-outline-teal btn-sm text-teal fw-bold"
+                                href="#ContactoSection">Contactanos</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-5 opacity-25">
+            <!-- Parte inferior -->
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="small mb-0 opacity-50">© 2026 Hotel Las Gaviotas. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a class="small text-light text-decoration-none opacity-50 me-4" href="#">Política de privacidad</a>
+                    <a class="small text-light text-decoration-none opacity-50" href="#">Términos y condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="src/core/comentarios.js"></script>
+<script type="module" src="src/opiniones.js"></script>
+
+</html>

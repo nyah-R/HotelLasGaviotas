@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>Las Gaviotas - Reserva</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/estilosReserva.css">
+</head>
+
+<body>
+
+    <!--=================== NAVBAR ================= -->
+
+    <header class="d-flex justify-content-between align-items-center px-4 py-3 sticky-top reserva-header">
+        <div class="d-flex align-items-center gap-4">
+            <a class="back-link text-decoration-none " href="index.html">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </a>
+
+            <a class="brand-text text-teal fw-bold fs-4 text-decoration-none" href="index.html#HeroSection">
+                <span class="material-symbols-outlined iconoNavbar">waves</span>
+                Las Gaviotas
+            </a>
+        </div>
+
+        <div class="d-flex align-items-center gap-2 me-4">
+            <span class="d-none d-md-inline fw-semibold">Hacer reserva</span>
+            <span class="material-symbols-outlined ">event_available</span>
+        </div>
+
+    </header>
+
+    <!--=================== MAIN CONTENT ================= -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section-reserva">
+            <div class="container hero-content-reserva px-4">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <h1 class="hero-title-reserva mb-2">Las Gaviotas</h1>
+                        <p id="subtituloR" class="hero-subtitle-reserva mb-0">"El paraíso a solo dos cuadras: tu
+                            refugio
+                            frente al mar."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Seccion de Reserva -->
+        <div class="container main-content-reserva">
+            <div class="reservation-card">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <div class="card-title-icon">
+                        <span class="material-symbols-outlined">calendar_month</span>
+                    </div>
+                    <h2 class="h4 mb-0">Reservar estancia</h2>
+                </div>
+                <form id="formReserva">
+                    <div class="row g-4">
+                        <!-- Nombre completo -->
+                        <div class="col-md-6">
+                            <label class="form-label">Nombre completo</label>
+                            <input id="nombre" class="form-control" placeholder="Ej. Juan Pérez" type="text" />
+                        </div>
+                        <!-- Contacto -->
+                        <div class="col-md-6">
+                            <label class="form-label">Teléfono</label>
+                            <input id="telefono" class="form-control" placeholder="09xxxxxxx" type="tel" />
+                            <div class="form-text mt-1" style="font-size: 10px;">Formato: 9 dígitos (09xxxxxxx)
+                            </div>
+                        </div>
+                        <!-- Email -->
+                        <div class="col-12">
+                            <label class="form-label">Email</label>
+                            <input id="email" class="form-control" placeholder="usuario@gmail.com" type="email" />
+                        </div>
+                        <!-- Tipo de habitación -->
+                        <div class="col-md-6">
+                            <label class="form-label">Tipo de habitación</label>
+                            <select id="habitacion" class="form-select">
+                                <option value="" disabled selected hidden>Seleccione una opción</option>
+                                <option value="estandar">Estándar</option>
+                                <option value="doble">Doble</option>
+                                <option value="suite">Suite</option>
+                                <option value="familiar">Familiar</option>
+                            </select>
+                        </div>
+                        <!-- Cantidad de huéspedes -->
+                        <div class="col-md-6">
+                            <label class="form-label">Cantidad de huéspedes</label>
+                            <input id="huespedes" class="form-control" min="1" type="number" value="1" />
+                        </div>
+                        <!-- Fechas -->
+                        <div class="col-md-6">
+                            <label class="form-label">Fecha de ingreso</label>
+                            <input id="ingreso" class="form-control" type="date" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Fecha de salida</label>
+                            <input id="salida" class="form-control" type="date" />
+                        </div>
+                        <!-- Servicios Opcionales -->
+                        <div class="col-12 mt-4">
+                            <label class="form-label d-block mb-2">Servicios Opcionales</label>
+                            <div class="d-flex gap-4">
+                                <div class="form-check">
+                                    <input id="breakfast" class="form-check-input" type="checkbox" />
+                                    <label class="form-check-label text-muted" for="breakfast">Desayuno
+                                        Buffet</label>
+                                </div>
+                                <div class="form-check">
+                                    <input id="transfer" class="form-check-input" type="checkbox" />
+                                    <label class="form-check-label text-muted" for="transfer">Traslado al
+                                        Aeropuerto</label>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Solicitudes especiales -->
+                        <div class="col-12 mt-4">
+                            <label class="form-label">Solicitudes especiales (Opcional)</label>
+                            <textarea id="solicitud" class="form-control"
+                                placeholder="Ej. Necesito una cuna para bebé, llegaremos pasadas las 22:00 hs, tenemos alguna alergia alimentaria, etc."
+                                rows="4"></textarea>
+                        </div>
+                        <!-- Información Importante -->
+                        <div class="col-12">
+                            <div class="info-box">
+                                <span class="material-symbols-outlined">info</span>
+                                <div>
+                                    <h6 class="text-primary fw-bold mb-1 titulosReservas">Información
+                                        Importante</h6>
+                                    <p class="text-muted mb-0" style="font-size: 14px;">
+                                        Esta es una <strong>solicitud de reserva</strong> sujeta a aprobación
+                                        del
+                                        administrador. No se procesará ningún pago en línea en este momento. Una
+                                        vez
+                                        confirmada la disponibilidad, nos pondremos en contacto para coordinar
+                                        los
+                                        detalles.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="mensajeReserva"></div>
+                        <!-- botón de envío -->
+                        <div class="col-12 mt-4">
+                            <button class="submit-btn shadow-sm" type="submit">
+                                <span>Enviar Solicitud de Reserva</span>
+                                <span class="material-symbols-outlined
+                                 iconoReservaEnviar ">send</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!--=================== FOOTER ================= -->
+
+    <footer class="bg-dark text-light section-padding pb-4">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Información del hotel -->
+                <div class="col-lg-4">
+                    <a class="d-flex align-items-center text-teal text-decoration-none fw-bold fs-4 mb-4"
+                        href="index.html">
+                        <span class="material-symbols-outlined me-2 fs-2">waves</span>
+                        Las Gaviotas
+                    </a>
+                    <p class="text-light opacity-50 pe-lg-5 mb-4">
+                        Un espacio pensado para disfrutar del descanso, la naturaleza y la tranquilidad junto al mar en
+                        Piriápolis.
+                    </p>
+                    <!-- Redes -->
+                    <div class="d-flex gap-3">
+                        <!-- Instagram -->
+                        <a class="btn btn-sm btn-outline-light rounded-circle p-2" href="#" aria-label="Instagram"
+                            title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <!-- WhatsApp -->
+                        <a class="btn btn-sm btn-outline-light rounded-circle p-2" href="https://wa.me/59812123456"
+                            target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <!-- Facebook -->
+                        <a class="btn btn-sm btn-outline-light rounded-circle p-2" href="#" aria-label="Facebook"
+                            title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Explorar -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="text-uppercase fw-bold mb-4 small footerTitulo">Explorar</h6>
+                    <ul class="list-unstyled opacity-75">
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#ServiciosSection">Servicios</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#GaleriaSection">Galería</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small" href="Servicios.html">Conocé
+                                nuestros servicios</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small" href="Reserva.html">Reservá tu
+                                estadía</a></li>
+                    </ul>
+                </div>
+                <!-- El hotel -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="text-uppercase fw-bold mb-4 small footerTitulo">El hotel</h6>
+                    <ul class="list-unstyled opacity-75">
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#opiniones">Opiniones</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#faq">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a class="text-light text-decoration-none small"
+                                href="index.html#ContactoSection">Contacto</a></li>
+                    </ul>
+                </div>
+                <!-- Contacto -->
+                <div class="col-md-6 col-lg-4">
+                    <h6 class="text-uppercase fw-bold mb-4 small footerTitulo">Contacto</h6>
+                    <ul class="list-unstyled opacity-75">
+                        <li class="mb-3 d-flex gap-3 small">
+                            <span class="material-symbols-outlined text-teal fs-5">location_on</span>
+                            Rambla de los Argentinos 1200, Piriápolis, Maldonado, Uruguay
+                        </li>
+                        <li class="mb-3 d-flex gap-3 small">
+                            <span class="material-symbols-outlined text-teal fs-5">phone</span>
+                            +598 12 123 456
+                        </li>
+                        <li class="mb-0">
+                            <a class="btn btn-outline-teal btn-sm text-teal fw-bold"
+                                href="#ContactoSection">Contactanos</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-5 opacity-25">
+            <!-- Parte inferior -->
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="small mb-0 opacity-50">© 2026 Hotel Las Gaviotas. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a class="small text-light text-decoration-none opacity-50 me-4" href="#">Política de privacidad</a>
+                    <a class="small text-light text-decoration-none opacity-50" href="#">Términos y condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/core/reservas.js"></script>
+    <script src="src/app.js"></script>
+
+</body>
+
+</html>

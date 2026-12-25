@@ -1,0 +1,129 @@
+:root {
+    --bs-primary: #00a8cc;
+    --bs-primary-rgb: 0, 168, 204;
+    --coral: #ff7f50;
+    --surface: #f4faff;
+    --on-surface: #121d23;
+    --gold: #ffc107;
+    --font-display: 'Playfair Display', serif;
+    --primary-color: #00677e;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--surface);
+    color: var(--on-surface);
+    -webkit-font-smoothing: antialiased;
+
+}
+
+/*========================
+        Scrollbar
+========================*/
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 103, 126, 0.35);
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 103, 126, 0.6);
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ==========================
+   CONFIGURACIÓN DE ICONOS
+========================== */
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-size: 24px;
+    line-height: 1;
+    display: inline-block;
+    white-space: nowrap;
+    vertical-align: middle;
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+}
+
+/* ==========================
+   CONFIGURACIÓN DE MARCA
+========================== */
+
+.brand-text {
+    font-family: var(--font-display);
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-weight: 700;
+}
+
+/* ==========================
+         COLORES
+========================== */
+
+.text-coral {
+    color: var(--coral);
+}
+
+.text-teal {
+    color: var(--bs-primary);
+}
+
+
+/* ==========================
+         BOTONES
+========================== */
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+
+.btn-primary:hover {
+    background-color: #008ba8;
+    border-color: #008ba8;
+}
+
+
+.btn-coral {
+    background-color: var(--coral);
+    border-color: var(--coral);
+    color: white;
+}
+
+
+.btn-coral:hover {
+    background-color: #e66e44;
+    border-color: #e66e44;
+    color: white;
+}
